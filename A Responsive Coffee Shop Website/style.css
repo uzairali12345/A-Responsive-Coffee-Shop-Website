@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fdf8f3;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 50px;
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+}
+.logo span {
+    color: #c49b63;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("Coffee bak.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    color: rgb(0, 0, 0);
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #c49b63;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 50px;
+}
+
+.about-container {
+    display: flex;
+    gap: 30px;
+}
+
+.about img {
+    width: 48%;
+    border-radius: 10px;
+}
+
+.about-text {
+    width: 48%;
+}
+
+/* MENU */
+.menu {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu .item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 50px;
+    background: #000000;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: auto;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .nav-links {
+        position: absolute;
+        right: 40px;
+        top: 75px;
+        background: rgba(0,0,0,0.85);
+        flex-direction: column;
+        display: none;
+        border-radius: 10px;
+        padding: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-container img,
+    .about-text {
+        width: 100%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
